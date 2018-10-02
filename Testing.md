@@ -1,0 +1,3 @@
+Please stick to using Go's [testing package](https://golang.org/pkg/testing/) conventions.
+
+Before using any third party libraries for testing, please make sure they are strictly necessary. 
