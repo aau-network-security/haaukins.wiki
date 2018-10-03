@@ -7,8 +7,8 @@ For cli version 1.0 we consider the same functionality that `go-ntp` also provid
 The commands to implement are as follows:
 
 - [x]  `ntp user invite`
-- [ ] `ntp user signup` - prompt for signup key, username and password
-- [ ] `ntp user login` - prompt for username and password
+- [x] `ntp user signup` - prompt for signup key, username and password
+- [x] `ntp user login` - prompt for username and password
 - [ ] `ntp event create [tag] [-n name] (-b buffer) (-c capacity) (-f frontends) (-ex exercises)`
 - [ ] `ntp event delete [tag]`
 - [ ] `ntp event list` - list all currently running events. Example output:
