@@ -50,7 +50,6 @@ We use the following identifiers
 | `event` | Each event has a subdomain that is used to route traffic by `go-ntp`. This subdomain is used as an event's identifier.  |
 | `exercise` | In the exercise definition file, each exercise has a tag list, and these tags can be used to identify exercises in the cli. |
 | `group` | A unique identifier will be generated for groups. In order to get a group's identifier, use a `list` command (see example below). |
-| `user` | The username |
 
 # Examples
 
