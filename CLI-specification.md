@@ -6,7 +6,7 @@
 For cli version 1.0 we consider the same functionality that `go-ntp` also provided beforehand.
 The commands to implement are as follows:
 
-- [ ]  `ntp user invite`
+- [x]  `ntp user invite`
 - [ ] `ntp user signup` - prompt for signup key, username and password
 - [ ] `ntp user login` - prompt for username and password
 - [ ] `ntp event create [tag] [-n name] (-b buffer) (-c capacity) (-f frontends) (-ex exercises)`
