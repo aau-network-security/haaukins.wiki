@@ -23,9 +23,9 @@ htx         HTX event       56          8               60
 ## Upcoming commands
 And a non-exhaustive list of future additions:
 - [ ] `ntp exercise update [id] (-ev event_id)` - update a certain exercise to its newest version (from the docker registry) and update running instances with the updated version (used for fixing broken exercises on the fly).
-- [ ] `ntp event list [tag] groups` - list the groups that participate in the event. Example output:
+- [ ] `ntp event list [tag] teams` - list the teams that participate in the event. Example output:
 ```
-GROUP ID         NAME              EMAIL
+TEAM ID          NAME              EMAIL
 f58a13m          BestTeam          kh@es.aau.dk
 jg018do          WorstTeam         tkp@es.aau.dk
 ```
@@ -36,13 +36,13 @@ sql
 xss
 phishing
 ```
-- [ ] `ntp event list [id] instances (-g group_ids) (-i image_ids)` - list the images for a certain event, with the option to filter on group- and image identifiers. Will be used to get an overview of what versions of images certain groups are running and to identify outliers. Example output (note that the `N` denotes the newest version of the image):
+- [ ] `ntp event list [id] instances (-t team_ids) (-i image_ids)` - list the images for a certain event, with the option to filter on team- and image identifiers. Will be used to get an overview of what versions of images certain teams are running and to identify outliers. Example output (note that the `N` denotes the newest version of the image):
 ```
-IMAGE ID                   TYPE      DIGEST         GROUP ID
+IMAGE ID                   TYPE      DIGEST         TEAM ID
 aau/sqlinjection-client    docker    N jb8mn21      f58a13m, jg018do
 aau/sqlinjection-server    docker    N f81jbz9      f58a13m, jg018do
 tpanum/unbound             docker    N 4efh9a       f58a13m
                                        8al134a      jg018do
 windows                    vm        N 74ab21a      f58a13m, jg018do
 ```
-- [ ] `ntp group reset [group id] lab` - Reset the lab of a group. In case of complete failure (for instance breaking their kali VM).
+- [ ] `ntp team reset [team id] lab` - Reset the lab of a team. In case of complete failure (for instance breaking their kali VM).
