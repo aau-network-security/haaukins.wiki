@@ -13,12 +13,12 @@ The commands to implement are as follows:
 - [ ] `ntp event stop [tag]`
 - [ ] `ntp event list` - list all currently running events. Example output:
 ```
-EVENT TAG   NAME            # GROUPS    # EXERCISES     CAPACITY
+EVENT TAG   NAME            # TEAMS    # EXERCISES     CAPACITY
 test        Test event      13          4               20
 exam        Important exam  25          2               25
 htx         HTX event       56          8               60
 ```
-- [ ] `ntp exercise reset [tag] [-ev event_id] (-g group_ids)` - reset a certain exercise for an event for a set of groups (used to fix exercises that have been broken by the groups themselves).
+- [ ] `ntp exercise reset [tag] [-ev event_id] (-t team_ids)` - reset a certain exercise for an event for a set of teams (used to fix exercises that have been broken by the teams themselves).
 
 ## Upcoming commands
 And a non-exhaustive list of future additions:
