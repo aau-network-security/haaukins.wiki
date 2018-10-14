@@ -10,8 +10,8 @@ The commands to implement are as follows:
 - [x] `ntp user signup` - prompt for signup key, username and password
 - [x] `ntp user login` - prompt for username and password
 - [x] `ntp event create [tag] [-n name] (-b buffer) (-c capacity) (-f frontends) (-ex exercises)`
-- [ ] `ntp event stop [tag]`
-- [ ] `ntp event list` - list all currently running events. Example output:
+- [x] `ntp event stop [tag]`
+- [x] `ntp event list` - list all currently running events. Example output:
 ```
 EVENT TAG   NAME            # TEAMS    # EXERCISES     CAPACITY
 test        Test event      13          4               20
