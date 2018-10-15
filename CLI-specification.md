@@ -18,12 +18,12 @@ test        Test event      13          4               20
 exam        Important exam  25          2               25
 htx         HTX event       56          8               60
 ```
-- [ ] `ntp exercise reset [tag] [-ev event_id] (-t team_ids)` - reset a certain exercise for an event for a set of teams (used to fix exercises that have been broken by the teams themselves).
+- [x] `ntp exercise reset [tag] [-ev event_id] (-t team_ids)` - reset a certain exercise for an event for a set of teams (used to fix exercises that have been broken by the teams themselves).
 
 ## Upcoming commands
 And a non-exhaustive list of future additions:
 - [ ] `ntp exercise update [id] (-ev event_id)` - update a certain exercise to its newest version (from the docker registry) and update running instances with the updated version (used for fixing broken exercises on the fly).
-- [ ] `ntp event list [tag] teams` - list the teams that participate in the event. Example output:
+- [x] `ntp event list [tag] teams` - list the teams that participate in the event. Example output:
 ```
 TEAM ID          NAME              EMAIL
 f58a13m          BestTeam          kh@es.aau.dk
