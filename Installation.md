@@ -30,7 +30,16 @@ You now have to pick and choose whether you want to install the client globally 
 #### Globally
 Navigate (in a terminal) to the folder in which you downloaded the client and perform: `$ mv ntp-[OS]-[ARCH] /usr/local/bin/`. Now you should have the `ntp` command available, test it out by running `$ ntp`. If that is not the case, check your environment variable `$PATH` and make sure use see `/usr/local/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
 
-### Locally
+#### Locally
 Navigate to the folder in which you downloaded the client and perform: `$ mkdir -p ~/bin && mv ntp-[OS]-[ARCH] ~/bin/`. Now you should have the `ntp` command available, test it out by running `$ ntp`. If that is not the case, check your environment variable `$PATH` and make sure use see `$HOME/bin` or `~/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
 
-## Windows
+#### Troubleshooting
+If you are unable to move the binary, it is typically because you need super user rights, simple prepend the command with `sudo` and try again.
+
+If you are confused about the command-line in general, please [see this guide](https://linuxjourney.com/lesson/the-shell).
+
+### Windows
+Coming soon...
+
+## 3) Rounding off...
+Now you have the command-line client of NTP installed and are ready to host your first event. However, in order to do that you need a user. How to become a user can be found in [this guide](https://github.com/aau-network-security/go-ntp/wiki/New_user).
