@@ -23,6 +23,15 @@ What is the name of my operating system?
 Then locate the file under the release with the name: `ntp-[OS]-[ARCH]` (e.g. `ntp-darwin-amd64` is the client for Mac OSX running 64-bit)
 
 ## 2) Install client on your system
-The binary you downloaded is a statically linked binary, meaning every that it needs in order to make it run is contained inside of it. Now you have to read the individual guide for your personal operating system)
+The binary you downloaded is a statically linked binary, meaning every that it needs in order to make it run is contained inside of it. Now you have to read the individual guide for your personal operating system). The use of `$` denotes that the command is expected to be run in a shell (on Windows this is typically `Start -> Run -> cmd` or PowerShell).
 
 ### Linux and OSX
+You now have to pick and choose whether you want to install the client globally on your system (the binary will be available to every user) or locally.
+
+#### Globally
+Navigate (in a terminal) to the folder in which you downloaded the client and perform: `$ mv ntp-[OS]-[ARCH] /usr/local/bin/`. Now you should have the `ntp` command available, test it out by running `$ ntp`. If that is not the case, check your environment variable `$PATH` and make sure use see `/usr/local/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
+
+### Locally
+Navigate to the folder in which you downloaded the client and perform: `$ mkdir -p ~/bin && mv ntp-[OS]-[ARCH] ~/bin/`. Now you should have the `ntp` command available, test it out by running `$ ntp`. If that is not the case, check your environment variable `$PATH` and make sure use see `$HOME/bin` or `~/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
+
+## Windows
