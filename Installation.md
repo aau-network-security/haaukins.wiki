@@ -1,4 +1,28 @@
 # Installation
 The NTP is designed in a client-server architecture, and thereby requires no access to the actual hardware that it is running on. This also means that the client requires network access (typically through the internet) to the server on which the actual event is being run.
 
-This guide will describe how to install the client on your local machine, in order for you to interact with the server and thereby manage events.
+This guide will describe how to install the **client** on **your local machine**, in order for you to interact with the server and thereby manage events.
+
+## 1) Download the latest version of the client
+Navigate to [the releases page](https://github.com/aau-network-security/go-ntp/releases) and find the latest version of the NTP.
+![How to find latest version of the NTP](https://i.imgur.com/Cjf6xU3.png)
+
+You are presented with a lot of binaries, and you have to select the appropriate one for your operating system.
+
+You find that by answering two questions:
+
+What architecture does my operating system run?
+- 32-bit: `ARCH = 386`
+- 64-bit: `ARCH = amd64`
+
+What is the name of my operating system?
+- Mac OSX: `OS = darwin`
+- Windows: `OS = windows`
+- Linux: `OS = linux`
+
+Then locate the file under the release with the name: `ntp-[OS]-[ARCH]` (e.g. `ntp-darwin-amd64` is the client for Mac OSX running 64-bit)
+
+## 2) Install client on your system
+The binary you downloaded is a statically linked binary, meaning every that it needs in order to make it run is contained inside of it. Now you have to read the individual guide for your personal operating system)
+
+### Linux and OSX
