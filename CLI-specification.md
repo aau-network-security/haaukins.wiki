@@ -2,7 +2,7 @@
 - Square brackets `[]` are required arguments
 - Round brackets `()` are optional arguments
 
-## Required commands
+## Supported commands
 For cli version 1.0 we consider the same functionality that `go-ntp` also provided beforehand.
 The commands to implement are as follows:
 
@@ -19,16 +19,16 @@ exam        Important exam  25          2               25
 htx         HTX event       56          8               60
 ```
 - [x] `ntp exercise reset [tag] [-ev event_id] (-t team_ids)` - reset a certain exercise for an event for a set of teams (used to fix exercises that have been broken by the teams themselves).
-
-## Upcoming commands
-And a non-exhaustive list of future additions:
-- [ ] `ntp exercise update [id] (-ev event_id)` - update a certain exercise to its newest version (from the docker registry) and update running instances with the updated version (used for fixing broken exercises on the fly).
 - [x] `ntp event list [tag] teams` - list the teams that participate in the event. Example output:
 ```
 TEAM ID          NAME              EMAIL
 f58a13m          BestTeam          kh@es.aau.dk
 jg018do          WorstTeam         tkp@es.aau.dk
 ```
+
+## Upcoming commands
+And a non-exhaustive list of future additions:
+- [ ] `ntp exercise update [id] (-ev event_id)` - update a certain exercise to its newest version (from the docker registry) and update running instances with the updated version (used for fixing broken exercises on the fly).
 - [ ] `ntp event list [tag] exercises` - list the exercises used in the event. Example output:
 ```
 EXERCISE ID
