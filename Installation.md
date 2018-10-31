@@ -28,12 +28,16 @@ The binary you downloaded is a statically linked binary, meaning every that it n
 You now have to pick and choose whether you want to install the client globally on your system (the binary will be available to every user) or locally.
 
 #### Globally
-Navigate (in a terminal) to the folder in which you downloaded the client and perform: `$ mv ntp-[OS]-[ARCH] /usr/local/bin/`. Now you should have the `ntp` command available, test it out by running `$ ntp`. If that is not the case, check your environment variable `$PATH` and make sure use see `/usr/local/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
+Navigate (in a terminal) to the folder in which you downloaded the client and perform: `$ mv ntp-[OS]-[ARCH] /usr/local/bin/ntp`.
+After make sure you set the executable bit: `$ chmod +x /usr/local/bin/ntp`.
+Now you should have the `ntp` command available, test it out by running `$ ntp`.
+If that is not the case, check your environment variable `$PATH` and make sure use see `/usr/local/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
 
 #### Locally
-Navigate to the folder in which you downloaded the client and perform: `$ mkdir -p ~/bin && mv ntp-[OS]-[ARCH] ~/bin/`.
+Navigate to the folder in which you downloaded the client and perform: `$ mkdir -p ~/.local/bin && mv ntp-[OS]-[ARCH] ~/.local/bin/ntp`.
+After make sure you set the executable bit: `$ chmod +x ~/.local/bin/ntp`
 Now you should have the `ntp` command available, test it out by running `$ ntp`. If that is not the case, check your environment variable `$PATH` and make sure use see `$HOME/bin` or `~/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
-This can be done by: `$ echo 'PATH="$PATH:$HOME/bin' >> ~/.profile`
+This can be done (but might not be needed) by: `$ echo 'PATH="$PATH:$HOME/.local/bin' >> ~/.profile`
 
 #### Troubleshooting
 If you are unable to move the binary, it is typically because you need super user rights, simple prepend the command with `sudo` and try again.
