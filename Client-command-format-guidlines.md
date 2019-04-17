@@ -4,7 +4,7 @@ This page shows the design principles for the cli command format and should ther
 # Format
 The following structure is used for *ALL* commands.
 ```
-hknd <entity> <action> <args>
+hkn <entity> <action> <args>
 ```
 where `hkn` is the binary, `entity` refers to the entity type, `action` the action to and `args` the required and optional arguments for the `entity` and `action` pair. 
 Note that the available actions are dependent on the selected entity, and the available arguments are dependent on the selected entity and action.
