@@ -1,10 +1,10 @@
-The NTP is designed in a client-server architecture, and thereby requires no access to the actual hardware that it is running on. This also means that the client requires network access (typically through the internet) to the server on which the actual event is being run.
+Haaukins is designed in a client-server architecture, and thereby requires no access to the actual hardware that it is running on. This also means that the client requires network access (typically through the internet) to the server on which the actual event is being run.
 
 This guide will describe how to install the **client** on **your local machine**, in order for you to interact with the server and thereby manage events.
 
 ## 1) Download the latest version of the client
-Navigate to [the releases page](https://github.com/aau-network-security/go-ntp/releases) and find the latest version of the NTP.
-![How to find latest version of the NTP](https://i.imgur.com/Cjf6xU3.png)
+Navigate to [the releases page](https://github.com/aau-network-security/haaukins/releases) and find the latest version of Haaukins.
+![How to find latest version of Haaukins](https://i.imgur.com/Cjf6xU3.png)
 
 You are presented with a lot of binaries, and you have to select the appropriate one for your operating system.
 
@@ -19,7 +19,7 @@ What is the name of my operating system?
 - Windows: `OS = windows`
 - Linux: `OS = linux`
 
-Then locate the file under the release with the name: `ntp-[OS]-[ARCH]` (e.g. `ntp-darwin-amd64` is the client for Mac OSX running 64-bit)
+Then locate the file under the release with the name: `hkn-[OS]-[ARCH]` (e.g. `hkn-darwin-amd64` is the client for Mac OSX running 64-bit)
 
 ## 2) Install client on your system
 The binary you downloaded is a statically linked binary, meaning every that it needs in order to make it run is contained inside of it. Now you have to read the individual guide for your personal operating system). The use of `$` denotes that the command is expected to be run in a shell (on Windows this is typically `Start -> Run -> cmd` or PowerShell).
@@ -28,15 +28,15 @@ The binary you downloaded is a statically linked binary, meaning every that it n
 You now have to pick and choose whether you want to install the client globally on your system (the binary will be available to every user) or locally.
 
 #### Globally
-Navigate (in a terminal) to the folder in which you downloaded the client and perform: `$ mv ntp-[OS]-[ARCH] /usr/local/bin/ntp`.
-After make sure you set the executable bit: `$ chmod +x /usr/local/bin/ntp`.
-Now you should have the `ntp` command available, test it out by running `$ ntp`.
+Navigate (in a terminal) to the folder in which you downloaded the client and perform: `$ mv hkn-[OS]-[ARCH] /usr/local/bin/hkn`.
+After make sure you set the executable bit: `$ chmod +x /usr/local/bin/hkn`.
+Now you should have the `hkn` command available, test it out by running `$ hkn`.
 If that is not the case, check your environment variable `$PATH` and make sure use see `/usr/local/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
 
 #### Locally
-Navigate to the folder in which you downloaded the client and perform: `$ mkdir -p ~/.local/bin && mv ntp-[OS]-[ARCH] ~/.local/bin/ntp`.
-After make sure you set the executable bit: `$ chmod +x ~/.local/bin/ntp`
-Now you should have the `ntp` command available, test it out by running `$ ntp`. If that is not the case, check your environment variable `$PATH` and make sure use see `$HOME/bin` or `~/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
+Navigate to the folder in which you downloaded the client and perform: `$ mkdir -p ~/.local/bin && mv hkn-[OS]-[ARCH] ~/.local/bin/hkn`.
+After make sure you set the executable bit: `$ chmod +x ~/.local/bin/hkn`
+Now you should have the `hkn` command available, test it out by running `$ hkn`. If that is not the case, check your environment variable `$PATH` and make sure use see `$HOME/bin` or `~/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
 This can be done (but might not be needed) by: `$ echo 'PATH="$PATH:$HOME/.local/bin' >> ~/.profile`
 
 #### Troubleshooting
@@ -47,12 +47,12 @@ If you are confused about the command-line in general, please [see this guide](h
 ### Windows
 
 #### Globally
-First navigate `C:\Program Files\` and create a new folder called `ntp`, then place the downloaded file in the newly created folder and rename it to `ntp.exe`.
-You should now have the following folder structure `C:\Program Files\ntp\ntp.exe`.
+First navigate `C:\Program Files\` and create a new folder called `hkn`, then place the downloaded file in the newly created folder and rename it to `hkn.exe`.
+You should now have the following folder structure `C:\Program Files\hkn\hkn.exe`.
 
 #### Locally
-Navigate to your home folder, e.g. `C:\Users\Emily`, create a folder called `ntp`, then place the downloaded file in the newly created folder and rename it to `ntp.exe`.
-You should now have the following folder structure `C:\Users\Emily\ntp\ntp.exe`.
+Navigate to your home folder, e.g. `C:\Users\Emily`, create a folder called `hkn`, then place the downloaded file in the newly created folder and rename it to `hkn.exe`.
+You should now have the following folder structure `C:\Users\Emily\hkn\hkn.exe`.
 
 #### Rest of the installation (environment variables)
 
@@ -82,7 +82,7 @@ For the `System variable`, click `New` in the second box, then fill it as follow
 ![Windows glob step 1](media/installation/win-glob-step1.png)
 ![Windows glob step 2](media/installation/win-glob-step2.png)
 
-Now you can just open your `cmd` or `powershell`, type `ntp` and you should be all good to go!
+Now you can just open your `cmd` or `powershell`, type `hkn` and you should be all good to go!
 
 ## 3) Rounding off...
-Now you have the command-line client of NTP installed and are ready to host your first event. However, in order to do that you need a user. How to become a user can be found in [this guide](https://github.com/aau-network-security/go-ntp/wiki/New-user).
+Now you have the command-line client of Haaukins installed and are ready to host your first event. However, in order to do that you need a user. How to become a user can be found in [this guide](https://github.com/aau-network-security/haaukins/wiki/New-user).
