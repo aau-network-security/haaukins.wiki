@@ -36,7 +36,6 @@ host:
 port:
   insecure: 8080
   secure: 8081
-ova-directory: "/scratch/ova"
 sign-key: ...
 tls:
   enabled: true
@@ -48,7 +47,18 @@ docker-repositories:
 - username: ...
   password: ...
   serveraddress: ...
+ova-directory: "/scratch/ova"
 ```
+The daemon can listen on two different host names for the reverse proxy and the gRPC traffic.
+In case a HTTPS connection is preferred, the TLS configuration must be enabled, and both the secure (HTTP) and insecure (HTTPS) port must be configured.
+
+If TLS is enabled, the `acme` field must be filled in, which ensures that `hknd` manages the TLS certificates.
+
+**- Note -** as of now, only Cloudflare is supported as the ACME DNS provider.
+
+The `docker-repositories` and `ova-directory` specify from which Docker repository and path on the filesystem `hknd` retrieves the images for the virtual instances.
+
+For all (latest) configuration options, take a look at the [Golang source code](https://github.com/aau-network-security/haaukins/blob/master/daemon/daemon.go#L61).
 
 ## exercises.yml
 Example
@@ -58,7 +68,7 @@ exercises:
     tags:
     - csrf
     docker:
-    - image: registry.sec-aau.dk/aau/csrf
+    - image: <image name>
       dns:
       - name: formalbank.com
         type: A
@@ -69,6 +79,9 @@ exercises:
         env: APP_FLAG
         points: 12
 ```
+This file contains a list of all exercises that can be run on Haaukins.
+
+For all (latest) configuration options, take a look at the [Golang source code](https://github.com/aau-network-security/haaukins/blob/master/store/exercise.go#L37).
 
 ## frontends.yml
 Example
@@ -76,4 +89,9 @@ Example
 frontends:
 - image: kali
   memoryMB: 4096
+  cpu: 2
 ```
+
+Contains a list of all frontends that Haaukins.
+The value of `image` can be used as a tag when creating a new event from the CLI.
+The daemon searches for the path `<ova-directory>/<image name>.ova`, where `ova-directory` is retrieved from the `config.yml`, and the `image name` is provided by the CLI user.
