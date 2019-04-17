@@ -1,0 +1,1 @@
+This page describes the process of configuring a host for running the Haaukins daemon, `hknd`.
