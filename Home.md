@@ -4,8 +4,8 @@
 - [CLI specification](https://github.com/aau-network-security/haaukins/wiki/CLI-specification)
 ## For organisers
 - [Configuring the daemon](https://github.com/aau-network-security/haaukins/wiki/Configuring-the-daemon)
-- [iptables rules](https://github.com/aau-network-security/haaukins/wiki/iptables-rules)
 - [Running as systemd service](https://github.com/aau-network-security/haaukins/wiki/Running-as-systemd-service)
+- [Iptables rules](https://github.com/aau-network-security/haaukins/wiki/Iptables-rules)
 ## For the developers
 - [Testing](https://github.com/aau-network-security/haaukins/wiki/Testing)
 - [CLI format guidelines](https://github.com/aau-network-security/haaukins/wiki/Client-command-format-guidlines)
