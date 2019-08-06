@@ -61,7 +61,7 @@ If TLS is enabled, the `acme` field must be filled in, which ensures that `hknd`
 
 The `docker-repositories` and `ova-directory` specify from which Docker repository and path on the filesystem `hknd` retrieves the images for the virtual instances.
 
-For all (latest) configuration options, take a look at the [Golang source code](https://github.com/aau-network-security/haaukins/blob/master/daemon/daemon.go#L61).
+For all (latest) configuration options, take a look at the `Config struct` in [Golang source code](https://github.com/aau-network-security/haaukins/blob/master/daemon/daemon.go#L82).
 
 ## exercises.yml
 Example
