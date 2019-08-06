@@ -84,7 +84,7 @@ exercises:
 ```
 This file contains a list of all exercises that can be run on Haaukins.
 
-For all (latest) configuration options, take a look at the [Golang source code](https://github.com/aau-network-security/haaukins/blob/master/store/exercise.go#L37).
+For all (latest) configuration options, take a look at the `Exercise struct` in the [Golang source code](https://github.com/aau-network-security/haaukins/blob/master/store/exercise.go#L41).
 
 ## frontends.yml
 Example
