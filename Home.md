@@ -7,6 +7,7 @@
 - [Running as systemd service](https://github.com/aau-network-security/haaukins/wiki/Running-as-systemd-service)
 - [Iptables rules](https://github.com/aau-network-security/haaukins/wiki/Iptables-rules)
 ## For the developers
-- [Testing](https://github.com/aau-network-security/haaukins/wiki/Testing)
-- [CLI format guidelines](https://github.com/aau-network-security/haaukins/wiki/Client-command-format-guidlines)
 - [Haaukins Architecture](https://github.com/aau-network-security/haaukins/wiki/Architecture-of-Haaukins)
+- [CLI format guidelines](https://github.com/aau-network-security/haaukins/wiki/Client-command-format-guidlines)
+- [Designing an exercise](https://github.com/aau-network-security/haaukins/wiki/Designing-a-exercise)
+- [Testing](https://github.com/aau-network-security/haaukins/wiki/Testing)
