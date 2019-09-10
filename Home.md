@@ -9,3 +9,4 @@
 ## For the developers
 - [Testing](https://github.com/aau-network-security/haaukins/wiki/Testing)
 - [CLI format guidelines](https://github.com/aau-network-security/haaukins/wiki/Client-command-format-guidlines)
+- [Haaukins Architecture](https://github.com/aau-network-security/haaukins/wiki/Architecture-of-Haaukins)
