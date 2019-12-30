@@ -4,42 +4,59 @@ This guide will describe how to install the **client** on **your local machine**
 
 ## 1) Download the latest version of the client
 Navigate to [the releases page](https://github.com/aau-network-security/haaukins/releases) and find the latest version of Haaukins.
-![How to find latest version of Haaukins](https://i.imgur.com/Cjf6xU3.png)
 
-You are presented with a lot of binaries, and you have to select the appropriate one for your operating system.
+![How to find latest version of Haaukins](media/installation/releases_page.png)
+
+You are presented with a lot of zip files which includes all necessary binary , readme and licence files, and you have to select the appropriate binary for your operating system.
 
 You find that by answering two questions:
 
-What architecture does my operating system run?
+**What architecture does my operating system run?**
+
 - 32-bit: `ARCH = 386`
 - 64-bit: `ARCH = amd64`
 
-What is the name of my operating system?
+**What is the name of my operating system?**
+
 - Mac OSX: `OS = darwin`
 - Windows: `OS = windows`
 - Linux: `OS = linux`
 
-Then locate the file under the release with the name: `hkn-[OS]-[ARCH]` (e.g. `hkn-darwin-amd64` is the client for Mac OSX running 64-bit)
+Then locate the file under the release with the name: `haaukins-[OS]-[ARCH].zip` (e.g. `haaukins_macOS_64-bit.zip` is the client files for Mac OSX running 64-bit)
 
 ## 2) Install client on your system
+
 The binary you downloaded is a statically linked binary, meaning every that it needs in order to make it run is contained inside of it. Now you have to read the individual guide for your personal operating system). The use of `$` denotes that the command is expected to be run in a shell (on Windows this is typically `Start -> Run -> cmd` or PowerShell).
 
 ### Linux and OSX
+
 You now have to pick and choose whether you want to install the client globally on your system (the binary will be available to every user) or locally.
 
 #### Globally
-Navigate (in a terminal) to the folder in which you downloaded the client and perform: `$ mv hkn-[OS]-[ARCH] /usr/local/bin/hkn`.
-After make sure you set the executable bit: `$ chmod +x /usr/local/bin/hkn`.
+
+
+Navigate (in a terminal) to the folder in which you downloaded the client and perform following steps: 
+
+   - `$ unzip haaukins_macOS_64-bit.zip `
+
+   - `$ mv haaukins_macOS_64-bit/hkn /usr/local/bin/hkn `
+
+   - `$ chmod +x /usr/local/bin/hkn`
+
+
 Now you should have the `hkn` command available, test it out by running `$ hkn`.
+
 If that is not the case, check your environment variable `$PATH` and make sure use see `/usr/local/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
 
 #### Locally
-Navigate to the folder in which you downloaded the client and perform: `$ mkdir -p ~/.local/bin && mv hkn-[OS]-[ARCH] ~/.local/bin/hkn`.
+
+Navigate to the folder in which you downloaded the client and perform: `$ mkdir -p ~/.local/bin && mv haaukins_macOS_64-bit/hkn ~/.local/bin/hkn`.
 After make sure you set the executable bit: `$ chmod +x ~/.local/bin/hkn`
 Now you should have the `hkn` command available, test it out by running `$ hkn`. If that is not the case, check your environment variable `$PATH` and make sure use see `$HOME/bin` or `~/bin` in there, else make sure to add it in your `.bashrc` or `.bash_profile` or `.zshrc` (depending on your the shell you use).
 This can be done (but might not be needed) by: `$ echo 'PATH="$PATH:$HOME/.local/bin' >> ~/.profile`
 
 #### Troubleshooting
+
 If you are unable to move the binary, it is typically because you need super user rights, simple prepend the command with `sudo` and try again.
 
 If you are confused about the command-line in general, please [see this guide](https://linuxjourney.com/lesson/the-shell).
@@ -86,3 +103,6 @@ Now you can just open your `cmd` or `powershell`, type `hkn` and you should be a
 
 ## 3) Rounding off...
 Now you have the command-line client of Haaukins installed and are ready to host your first event. However, in order to do that you need a user. How to become a user can be found in [this guide](https://github.com/aau-network-security/haaukins/wiki/New-user).
+
+
+__To see installation process of haaukins daemon, checkout this [page](Configuring-the-daemon.md)__

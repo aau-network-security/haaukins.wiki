@@ -28,9 +28,11 @@ The following `YAML` files must be created manually and serve as configuration f
 | `frontends.yml`    | The specification of the existing frontends               |
 
 The `users.yml` acts as a database that stores the information of CLI users.
+
 The `event` directory serves as a database for events, such as the registered teams, the progress of teams and the monitored mouse clicks and key strokes.
 
 ## config.yml
+
 Example
 ```yaml
 host:
@@ -51,6 +53,10 @@ docker-repositories:
   password: ...
   serveraddress: ...
 ova-directory: "/scratch/ova"
+exercises-file: "...."
+users-file: "<location-of-users-file>"
+exercises-file: "<location-of-exercises-file>"
+frontends-file: "<location-of-frontends-file>"
 ```
 The daemon can listen on two different host names for the reverse proxy and the gRPC traffic.
 In case a HTTPS connection is preferred, the TLS configuration must be enabled, and both the secure (HTTP) and insecure (HTTPS) port must be configured.
