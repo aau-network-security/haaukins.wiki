@@ -36,27 +36,71 @@ The `event` directory serves as a database for events, such as the registered te
 Example
 ```yaml
 host:
-  http: ntp-event.dk
-  grpc: cli.sec-aau.dk
+    http: <main-domain-address>
+    grpc: <grpc-domain-address>
 port:
-  insecure: 8080
-  secure: 8081
-sign-key: ...
+    insecure: <http-port>
+    secure: <https-port>
+
 tls:
   enabled: true
-  acme:
-    email: ...
-    api-key: ...
-    development: false
+  certfile: "<fullpath-to-certfile>"
+  certkey: "<fullpath-to-privkey>"
+  cafile: "<fullpath-to-ca-file>"
+
+
+files:
+  ova-directory: "<fullpath>"
+  users-file: "<fullpath>"
+  exercises-file: "<fullpath>"
+  frontends-file: "<fullpath>"
+  events-directory: "<fullpath>"
+  log-directory: "<fullpath>"
+
+# in normal cases prodmode should be true
+# however for time being, it is set to false
+# until challenges organized very well on gitlab
+prodmode: false
+
+db-config:
+  grpc: <haaukins-store-service-dns-record-or-ip>:<port>
+  auth-key: <auth-key-for-grpc-auth>
+  sign-key: <sign-key-for-grpc-auth>
+  tls:
+    enabled: true
+    certfile: "<fullpath-to-certfile>"
+    certkey: "<fullpath-to-privkey>"
+    cafile: "<fullpath-to-ca-file>"
+
+vpn-service:
+   endpoint: <vpn-service-dns-record-or-ip>
+   port: <port>
+   auth-key: <auth-key-for-grpc-auth>
+   sign-key: <sign-key-for-grpc-auth>
+   client-conf-dir: /etc/wireguard/
+   tls:
+    enabled: true
+    certfile: "<fullpath-to-certfile>"
+    certkey: "<fullpath-to-privkey>"
+    cafile: "<fullpath-to-ca-file>"
+
+exercise-service:
+  grpc: <exercises-service-dns-record-or-ip>:<port>
+  auth-key: <auth-key-for-grpc-auth>
+  sign-key: <sign-key-for-grpc-auth>
+  tls:
+    enabled: true
+    certfile: "<fullpath-to-certfile>"
+    certkey: "<fullpath-to-privkey>"
+    cafile: "<fullpath-to-ca-file>"
+
+
+recaptcha-key: <google-recaptcha-key>
+sign-key: <grpc-signing-key-for-ack>
 docker-repositories:
-- username: ...
-  password: ...
-  serveraddress: ...
-ova-directory: "/scratch/ova"
-exercises-file: "...."
-users-file: "<location-of-users-file>"
-exercises-file: "<location-of-exercises-file>"
-frontends-file: "<location-of-frontends-file>"
+- username: <registry-username>
+  password: <registry-user-password>
+  serveraddress: <registry-dns-record-or-ip>
 ```
 The daemon can listen on two different host names for the reverse proxy and the gRPC traffic.
 In case a HTTPS connection is preferred, the TLS configuration must be enabled, and both the secure (HTTP) and insecure (HTTPS) port must be configured.
